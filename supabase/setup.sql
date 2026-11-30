@@ -8,7 +8,7 @@ create table if not exists public.config (
   id int primary key default 1 check (id = 1),
   precio int,                                   -- COP por pareja; null = "Por confirmar"
   cupos int not null default 16 check (cupos between 2 and 256),
-  fecha_limite date default '2026-11-28',
+  fecha_limite date default '2026-12-12',
   inscripciones_abiertas boolean not null default true,
   horas_reserva int not null default 48,
   direccion text default 'Sabotage Bar · Montería, Córdoba',
